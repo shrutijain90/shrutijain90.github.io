@@ -9,4 +9,4 @@ description:
 
 Current CV hosted <a href="/assets/pdf/CV_Shruti_Jain.pdf" target="_blank">here</a>.
 
-[Last updated: March 2025]
+[Last updated: December 2026]

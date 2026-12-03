@@ -38,3 +38,11 @@ nav_order: 3
 <div class="publications">
 {% bibliography -f conferences -q @* %}
 </div>
+
+&nbsp;
+
+#### invited talks
+
+<div class="publications">
+{% bibliography -f talks -q @* %}
+</div>

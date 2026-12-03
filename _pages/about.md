@@ -2,15 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD candidate at Oxford, Consultant at The World Bank
+subtitle: Postdoctoral Researcher at the Institute of Environmental Sciences (CML), Leiden University
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>School of Geography & the Environment</p>
-    <p>University of Oxford</p>
+    <p>Institute of Environmental Sciences (CML)</p>
+    <p>Leiden University</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -27,6 +27,6 @@ latest_posts:
 ---
 
 <br/>
-I am a PhD candidate in the School of Geography and the Environment at the [University of Oxford](https://www.geog.ox.ac.uk/graduate/research/sjain.html), and an Oxford-Reuben Scholar in Environmental Change at [Reuben College](https://reuben.ox.ac.uk/). I explore the resilience and environmental impacts of global food systems. My research involves mapping food flow networks at subnational scales using predictive modelling, projecting future food flow networks under socio-economic pathways and dietary change scenarios, and estimating the environmental impacts of food supply chains. I am based in the Smith School of Enterprise and the Environment cluster, and my research is supervised by Professor Sam Fankhauser and Dr Radhika Khosla. 
+I am a Postdoctoral Researcher at the [Institute of Environmental Sciences (CML)](https://www.universiteitleiden.nl/en/science/environmental-sciences), Leiden University, working on the [Horizon Europe 'Greengrocer' project](https://greengrocer.nilu.no/). My research focuses on the resilience and sustainability of global food systems. I completed my PhD in Geography and the Environment at the [University of Oxford](https://www.geog.ox.ac.uk/), where I was an Oxford-Reuben Scholar in Environmental Change at [Reuben College](https://reuben.ox.ac.uk/). 
 
-I also work as a consultant with the [World Bank's LSMS Program](https://www.worldbank.org/en/programs/lsms) on the 50x2030 Initiative to close the agricultural data gap in the developing world. Prior to my PhD, I served as Lead Agricultural Data Scientist at Atlas AI, a silicon-valley startup founded by Stanford University Professors David Lobell, Marshall Burke, and Stefano Ermon. I obtained a Masters in Public Policy from [UC Berkeley](https://gspp.berkeley.edu/), and a Bachelors in Electronics and Communication Engineering from IIT Roorkee.
+Previously, I was a consultant with the [World Bank's LSMS Program](https://www.worldbank.org/en/programs/lsms) on the 50x2030 Initiative to close the agricultural data gap in the developing world, and Senior Data Scientist and Agriculture Lead at Atlas AI. I obtained a Master of Public Policy from [UC Berkeley](https://gspp.berkeley.edu/), and a Bachelor of Technology in Electronics and Communication Engineering from IIT Roorkee.

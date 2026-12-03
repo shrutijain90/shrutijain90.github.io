@@ -11,10 +11,10 @@ nav_order: 4
 
 University of Oxford (Graduate Teaching Assistant):
 
-- Sustainable Finance, Oxford School of Geogrpahy and the Environment, 2024
-- Business Strategy for Sustainability, Oxford School of Geogrpahy and the Environment, 2024
-- New Environmental Economic Thinking, Oxford School of Geogrpahy and the Environment, 2023
-- Methods and Data, Oxford School of Geogrpahy and the Environment, 2023
+- Sustainable Finance, Oxford School of Geography and the Environment, 2024
+- Business Strategy for Sustainability, Oxford School of Geography and the Environment, 2024
+- New Environmental Economic Thinking, Oxford School of Geography and the Environment, 2023
+- Methods and Data, Oxford School of Geography and the Environment, 2023
 
 University of California, Berkeley (Graduate Teaching Assistant):
 
@@ -25,5 +25,5 @@ University of California, Berkeley (Graduate Teaching Assistant):
 
 Seminars and Workshops:
 
-- GIS Skills Workshop, Oxford School of Geogrpahy and the Environment, 2022
+- GIS Skills Workshop, Oxford School of Geography and the Environment, 2022
 - [Crop type mapping using satellite data](https://github.com/shrutijain90/geo4dev-ct-map), CEGA Geospatial Analysis for Development (Geo4Dev) Workshop Series, 2022
