@@ -1,7 +1,7 @@
 {% assign repo_url = include.repository | strip | split: '/' %}
 
-<div class="repo p-2 text-center">
-  <a class="card p-3" href="https://github.com/{{ include.repository | strip }}">
+<div class="repo col-12 col-md-6 p-2">
+  <a class="card h-100 p-3" href="https://github.com/{{ include.repository | strip }}">
     <span><i class="fa-brands fa-github"></i> {{ repo_url[1] }}</span>
   </a>
 </div>
